@@ -1,0 +1,12 @@
+*{
+    background-color: rgb(221, 184, 190);
+    color: rgb(231, 223, 213);
+    
+}
+h1{
+    direction: rtl;
+    letter-spacing: 10px;
+    text-align: center;
+    text-decoration: underline;
+    border: black solid 2px;
+}

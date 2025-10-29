@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="bb">
+        <div id ="box1"></div>
+        <div id="box2"></div>   
+        
+    </div>
+    <div id="ball"> ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವದ ಶುಭಾಶಯಗಳು</div>
+    <style>
+        
+        #ball{
+            width: 250px;
+            height: 50px;
+            color:yellow
+            position: absolute;
+            animation: moveRight 4s infinite;
+            bottom: 20px;
+            
+        }
+        @keyframes moveRight {
+            0% { left: 0; }
+            50% { left:100% }
+            100% { left: 0;}
+        }   
+
+        #bb{
+           height: 400px;
+           width: 150px;
+           background-color: black;
+           display: flex;
+           gap: 0;
+        }
+        #box1{
+            position: absolute;
+            width: 100px;
+            height: 200px;
+            padding: 10px;
+            margin: 10px;
+            background-color: yellow;
+            border-color: white solid 2px;
+           
+        }
+        #box2{
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            padding: 10px;
+            margin: 10px;
+            background-color: red;
+            border-color: white solid 2px;
+            
+        }
+       
+    </style>
+        
+</body>
+</html>

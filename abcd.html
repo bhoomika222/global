@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote</title>
+    <style>
+        body {
+            /* background image instead of solid colour */
+            background: url('https://pixabay.com/get/g6a2cebee93c40bbd22a8d2cf04401d568dea0b24038a14f0b0e59abf8dae70af6b3c0d193b5c04e9b1e5e6a3aaba0fc8_1920.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Times New Roman', Times, serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            margin: 0;
+            padding: 0;
+        }
+        img {
+            display: block;
+            margin: 20px;
+            max-width: 300px;
+            border-radius: 10px;
+        }
+        input, button {
+            margin: 5px;
+            padding: 10px;
+            border-radius: 7px;
+            border: 1px solid #999;
+        }
+        button {
+            background-color: rgba(255, 235, 205, 0.9); /* slightly transparent bisque */
+            color: blueviolet;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: rgba(255, 228, 196, 0.9);
+            color: darkmagenta;
+        }
+        p {
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 18px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+        /* Optional: better readability on inputs */
+        input {
+            background-color: rgba(255,255,255,0.9);
+        }
+    </style>
+</head>
+<body>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVteAxV8qoK-utv_e5aA-WX97esptbUfOMKA&s" alt="Voting illustration">
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="number" id="age" placeholder="Enter your age">
+    <button onclick="vote()">Submit</button>
+    <br>
+    <p id="Result"></p>
+
+    <script>
+        function vote() {
+            var name = document.getElementById("name").value.trim();
+            var age = parseInt(document.getElementById("age").value, 10);
+            var result = document.getElementById("Result");
+
+            if (!name) {
+                result.inner
